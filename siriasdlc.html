@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>SiriasDLC</title>
+<meta name="claude:search" content="Сайт игрового клиента SiriasDLC: описание, тарифы, регистрация, личный кабинет с промокодами на скидку 15%, активация лицензионных ключей и скачивание лаунчера. Тёмный неоновый дизайн.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600&display=swap">
+<style>
+:root{--bg:#0a0713;--card:#150f26;--line:#2b2145;--tx:#ece8f7;--mu:#9a90b8;--ac:#a66bff;--ac2:#35e0ff;--ok:#4be39a;--er:#ff6b86;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#0a0713}}
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#2a1456 0,transparent 60%),radial-gradient(700px 400px at 0 20%,#0b2a3d 0,transparent 60%),var(--bg);color:var(--tx);font:16px/1.55 Manrope,system-ui,sans-serif;min-height:100vh}
+h1,h2,h3,.logo{font-family:Unbounded,system-ui,sans-serif;margin:0}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;gap:12px;flex-wrap:wrap}
+.logo{font-size:20px;font-weight:700;letter-spacing:.5px}.logo b{color:var(--ac2)}
+nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn{background:linear-gradient(135deg,var(--ac),#6b4bff);color:#fff;border:0;border-radius:12px;padding:11px 20px;font:600 15px Manrope,sans-serif;cursor:pointer;text-decoration:none;display:inline-block;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px #a66bff55}
+.btn.g{background:transparent;border:1px solid var(--line);color:var(--tx)}.btn.g:hover{border-color:var(--ac);box-shadow:none}
+.btn:focus-visible,input:focus-visible{outline:2px solid var(--ac2);outline-offset:2px}
+main{max-width:1050px;margin:0 auto;padding:0 5vw 80px}
+.hero{padding:70px 0 50px;max-width:720px}
+.hero h1{font-size:clamp(34px,7vw,64px);line-height:1.05;margin-bottom:18px;background:linear-gradient(90deg,#fff,var(--ac2) 60%,var(--ac));-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .8s both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.hero p{color:var(--mu);font-size:18px;margin:0 0 26px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:10px 0 50px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{font-size:16px;margin-bottom:8px}.card p{margin:0;color:var(--mu);font-size:14.5px}
+h2{font-size:24px;margin:36px 0 18px}
+.price{font:700 30px Unbounded,sans-serif;margin:10px 0}.price s{color:var(--mu);font-size:16px;margin-right:6px}
+.card.hot{border-color:var(--ac);box-shadow:0 0 0 1px var(--ac) inset,0 10px 40px #a66bff22}
+.modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:20px;z-index:20}.modal.on{display:grid}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;width:100%;max-width:380px}
+label{display:block;font-size:13px;color:var(--mu);margin:14px 0 6px}
+input{width:100%;background:#0d0819;border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--tx);font:16px Manrope,sans-serif}
+.msg{min-height:20px;font-size:14px;margin-top:10px;color:var(--er)}.msg.ok{color:var(--ok)}
+.tabs{display:flex;gap:6px;margin-bottom:6px}.tabs button{flex:1}
+.tabs .on{background:var(--ac);border-color:var(--ac)}
+.promo{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:#0d0819;border:1px dashed var(--ac);border-radius:10px;padding:8px 14px;font:600 15px monospace;cursor:pointer;color:var(--ac2)}
+.chip:hover{background:#1c1235}
+.pill{display:inline-block;border-radius:99px;padding:3px 12px;font-size:13px;background:#4be39a22;color:var(--ok)}
+.hide{display:none!important}
+footer{text-align:center;color:var(--mu);font-size:13px;padding:30px}
+</style></head><body>
+<header><div class="logo">Sirias<b>DLC</b></div><nav id="nav"></nav></header>
+<main>
+<section id="home">
+<div class="hero"><h1>SiriasDLC. Больше контроля в игре.</h1>
+<p>Лаунчер, лицензия и обновления в одном аккаунте. Зарегистрируйся, активируй ключ и скачай клиент.</p>
+<div class="row"><button class="btn" onclick="openAuth('reg')">Создать аккаунт</button><a class="btn g" href="#plans">Тарифы</a></div></div>
+<div class="grid">
+<div class="card"><h3>Быстрый лаунчер</h3><p>Один клик — и клиент запущен с актуальной версией.</p></div>
+<div class="card"><h3>Аккаунт и сессия</h3><p>Войди один раз — сайт запомнит тебя на этом устройстве.</p></div>
+<div class="card"><h3>Скидка 15%</h3><p>Промокоды лежат в личном профиле, копируются в один клик.</p></div>
+</div>
+<h2 id="plans">Тарифы</h2>
+<div class="grid" id="plansGrid"></div>
+</section>
+
+<section id="profile" class="hide">
+<h2>Личный профиль</h2>
+<div class="grid">
+<div class="card"><h3 id="pname"></h3><p id="pinfo"></p><p style="margin-top:10px">Подписка: <span class="pill" id="psub">нет</span></p></div>
+<div class="card"><h3>Скачать лаунчер</h3><p>Версия для Windows (.exe).</p><br><a class="btn" id="dl" href="#" download="SiriasDLC.exe">Скачать лаунчер</a><div class="msg" id="dlmsg"></div></div><div class="card"><h3>Сброс HWID</h3><p>Привяжи лицензию к новому ПК. Цена: 59 ₽.</p><br><button class="btn" onclick="buy()">Сбросить HWID за 59 ₽</button></div>
+</div>
+<div class="card" style="margin-bottom:16px"><h3>Активировать ключ</h3><p>Формат XXXXX-XXXXX-XXXXX</p>
+<div class="row" style="margin-top:12px"><input id="key" placeholder="Введи ключ" style="max-width:320px" autocomplete="off"><button class="btn" onclick="redeem()">Активировать</button></div><div class="msg" id="kmsg"></div></div>
+<div class="card"><h3>Промокоды на скидку 15%</h3><p>Нажми на код, чтобы скопировать. Он применится в тарифах.</p>
+<div class="promo" id="promos" style="margin-top:14px"></div><div class="msg ok" id="pmsg"></div></div>
+</section>
+</main>
+<footer>© SiriasDLC</footer>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeAuth()"><div class="box">
+<div class="tabs"><button class="btn g" id="tl" onclick="openAuth('login')">Вход</button><button class="btn g" id="tr" onclick="openAuth('reg')">Регистрация</button></div>
+<label for="u" id="ul">Логин</label><input id="u" autocomplete="username"><div id="regx"><label for="em">Почта</label><input id="em" type="email" autocomplete="email"><label for="pr">Промокод (необязательно)</label><input id="pr" autocomplete="off"><p style="font-size:12px;color:var(--mu);margin:6px 0 0">Промокод закрепляется за аккаунтом, изменить его потом нельзя.</p></div>
+<label for="p">Пароль</label><input id="p" type="password" autocomplete="current-password">
+<div class="msg" id="amsg"></div><button class="btn" style="width:100%;margin-top:6px" id="go" onclick="submitAuth()">Войти</button>
+</div></div>
+
+<script>
+const KEYS={"280j3mo32zz":"30","f6hinpyat1":"30","k2nbew19b9":"30","1c2eyygxnst":"30","28411v3cjad":"30","1lr3of7hmgn":"f","b8y2mra3oo":"f","28rtmg512v6":"f","22faet2eq5g":"f","tkkkb1zssz":"f","1094z9brb55":"f","17wm1zi5rjr":"f","vt2ixu8y7n":"f","1i8z1dscpj8":"f","xo12q1gbe2":"f","1v052qa5170":"f","1emjwogtvcl":"f","1sqnildnhq2":"f","1tkfcnzsgth":"f","1q1nghoz6kv":"f","1n3kz0iztjl":"f","1t1sbb0j9xo":"f","7bv5iu6abl":"f","17rn5bbr0gf":"f","1wjwuhr83qm":"f","22cz3c4kpbw":"f","1qq7ieze0ex":"f","5qn6ml7y4w":"f","64n833xvs":"f","sjdah8uvjz":"f","1ttsyd30xvj":"f","17n053yoyk0":"f","1wrfxcx8733":"f","21mvjluiyg5":"f","1tnks0mwduw":"f","1dthwhz9yus":"f","2140601cdwc":"f","1r7pzgldbbd":"f","6bvsg5b9n":"f","celvr7oiii":"f","qlejltv33a":"f","1l5q9fpupds":"f","168ls4pcvds":"f","zsnhrmk7hn":"f","21q8jznzuow":"f","25kqcarn184":"f","ys0228nwp1":"f","bvzboilb0a":"f","23cdrk0wb1s":"f","e1xybeti14":"f","18p58wpsewj":"f","aqacit6gby":"f","22zx0dti4pk":"f","20g5zkphwzx":"f","awm3py2dwb":"f","jt4dnsu9x":"f","1rt9l6a47d5":"f","1f68di0vnch":"f","plczkvxkof":"f","1dz69zcz5t8":"f","1uydi3glc3b":"f","kl9ppf08rm":"f","1shbggiquyf":"f","q9pvu4vce6":"f","11tq8vmi1wj":"f","1sasf67vnj6":"f","1xzagk1iqcs":"f","1jkry713apy":"f","1k6xzd05xnj":"f","6yf9rqun7y":"f","fxboiiftp":"f","28r0ko4wqxg":"f","2ezcsvj5roz":"f","1zpos8eyio4":"f","g5596i8sfw":"f","1oii7e39hhg":"f","1lvp4igvq1m":"f","26cxo9tft9n":"f","u0qmsa7gme":"f","279qlg4e6dm":"f","22jy57le46o":"f","25ov9ws6yjr":"f","132gnuufsop":"f","23wlyj1r7be":"f","t15wibz3bs":"f","26xqyimx73k":"f","2e8uhfauf67":"f","hge1ol1k0i":"f","1cq2iyydhme":"f","219tucqskjw":"f","1d378y77czw":"f","9vxkc31wmi":"f","bizogyonvz":"f","4m69kpq7bo":"f","fi19ud30qu":"f","1zzoxwt52fq":"f","1fxpxrjji29":"f","qqa7q2aq6u":"f","12jlu6h1x6y":"f","24r4nzq0rrs":"f","1kd1r9wzh5g":"f","19d2kugaafo":"f","yd3y48udmv":"f","1xturxpnay4":"f","oy5e207wb8":"f","18tc66vttue":"f","1v2un7wh4ne":"f","2cbu09v5owm":"f","l6blk82euv":"f","1fgwnhtsur":"f","1dk0wfsn8og":"f","gkinnkpme0":"f","qxmxkt48v4":"f","1jcr50tt2ri":"f","24lu537vaer":"f","1b0g43am2r":"f","ft0axk3vas":"f","1lr6gopyt9o":"f","20dsq4chyb8":"f","235c9fituc1":"f","2ejwq0ct0uu":"30","2brfq2xuus3":"30","1x8hmwu3mn3":"30","qe8w9aczv3":"30","1ekvg9ie5e7":"30","12eiotxazpg":"30","2nwzcflgvu":"30","1ojb9s8tv13":"30","1bd0ro2supe":"30","22k5gv54a6p":"30","1fdez52acjo":"30","27vr0f472tv":"30","1q0yerk0txd":"30","26igb0lnmc0":"30","e26zfoc636":"30","1s769cxeyrm":"30","8wrdjbkoxj":"30","25era29292s":"30","19zt35bjukn":"30","ttmwadjwos":"30","2eik4lcd4f8":"30","2fsirblgbjc":"30","a0ikl3mfbq":"30","17dq1mfqhlx":"30","dd6zykxggr":"30","1fkifwdrlz0":"30","290xk2t0jes":"30","1455th7l4hn":"30","ylsge13knh":"30","1aj2kalhxu4":"30","1p1qhog8dgj":"30","mafup7racv":"30","2gf0v742rvr":"30","1c2z8c3m5sr":"30","2c17vhvg0r3":"30","8g04hdy373":"30","71sew9iuvk":"30","2ftt6pmlju4":"30","18f1upmfni3":"30","tqu6ed9d7z":"30","1m9ds39166d":"30","bczyrmtv2y":"30","dq0dv9vd0w":"30","2535q3nd6v4":"30","1ntje4w8gje":"30","a6gm382hy9":"30","29farwqtd3h":"30","10lsl7s84zi":"30","j1dn57m2ts":"30","1s7m6jksq25":"30","2b1qi5lcjxi":"30","jwcui7acle":"30","1abp468b0v2":"30","wghv0iw6o6":"30","1kssxmkf6j9":"30","hd9we3vgst":"30","fizzng4dxe":"30","12rsvzcw2om":"30","i65f0xrttb":"30","1erivb9rhay":"30","29d69so9z5k":"30","c4ewoa9gaa":"30","209wi683vna":"30","1te89oq7kzc":"30","avox7rf5as":"30","cogodzuhhi":"30","n9lnygfzst":"30","13mw4uasvu9":"30","18iv6dkxgl8":"30","1urjka1dfxi":"30","6wfutshnv8":"30","1txvx83jvj1":"30","1d01sdc6hwq":"30","fdxlr69m13":"30","esjyu04u5f":"30","v5gc2wtg3b":"30","2evqctsxei5":"30","ka6d68y5qm":"30","ercu1cxjpo":"30","12bqwadw0va":"30","1nqsuqd527q":"30","1hc3mhh0rm6":"30","1zy9a7xymgl":"30","298m523k5tm":"30","o4q7wbpmnx":"30","24y5ior6thx":"30","260ia1bcza1":"30","1rdep6cou57":"30","185b71xk8k":"30","17ar2ovbajx":"30","17f8ypsdhpc":"30","n7p0gqxfsy":"30","x14lf2myw7":"30","veqa12io9h":"30","1cum9bhvx4b":"30","1fhe1mp4obo":"30","7aodse7jjo":"30","1apb6f0agnj":"30","1e70sb44k5j":"30","1w2e9l68jyp":"30","17xw13muokd":"30","1lbtmq6h8a5":"30","2181ou7ktze":"30","3ovh1bjevm":"30","2ea3v3dj0sy":"30","1eem9qwaobk":"30","ueq01j9eeo":"30","14jiw68k026":"30","132dhzfmko6":"30","rpyth8b46q":"30","2gld0lkdc8r":"30","2fbop5d1rjk":"30","9346qsoqqz":"30","2aqm82gmhf4":"30","15qatvi1lfa":"30","1z3ciwzeeco":"30","1hat6jt8l8l":"30","14nyb2x9o2g":"30","1fo2ftamiq5":"30","1wxxjx1qfw6":"30","28wog4w08ng":"30","8u5vpe4u4f":"30","18bnx1pdi6m":"30","uqa3mmpfv4":"30","2bwmgjbr1fe":"30","1kvbh9a1vg1":"30","nczl0938rx":"30","mlbk7g1g5f":"30","26mlpgzwh86":"30","1mvtjxsx42h":"30","tcto474uh0":"30","gzm1alfpmj":"30","1fcnwnnhhw5":"30","27gup0tqv57":"30","1d57cdpcya2":"30","ow1d3dvzse":"30","3aa69pe3zi":"30","1yvyw6rkugg":"30","1rgp9qg7i0i":"30","12uqjem6o4q":"30","87gsf8vueq":"30","20w2q0jlkn0":"30","71x1l88kn1":"30","1b187sr0zep":"30","1bg8kfvmvvq":"30","1k5c6dweodz":"30","1zqwag9vpux":"30","l2yk0rww52":"30","1bweke1x20s":"30","1v9p4hfgo0v":"30","27wquhmibmu":"30","2a90rt9wdlt":"30","2dvb807vian":"30","143vd0fvfhh":"30","1otq26nqymm":"30","29pjek9yikr":"30","1extcrw8v53":"30","27jjvdwr3kv":"30","25d1niq0cbp":"30","26kuno2ng4r":"30","oo10k39vyt":"30","1iu09f00pc7":"30","jqbjzrk6z2":"30","2eh0qr49q9h":"30","2cpi54hfb8h":"30","2evowlkr030":"30","2dc7qjgrmxy":"30","fox1a95xmu":"30","afqma3gofj":"30","3jenntzdx3":"30","148bl5d7spl":"30","1fcdx9ivw05":"30","1r0kskdyetu":"30","1j0m65lfkyx":"30","20gzvk0zqxw":"30","1ppigrabxu8":"30","172h7622fmv":"30","oih746uxnx":"30","cqm3ivlarm":"30","1iuekvzynl":"30","m2twzfg3ex":"30","29qvwlfrvaf":"30","xfqqtkwdug":"30","3ujap3gbe4":"30","kuo3txslyt":"30","1xt9t9rfzqo":"30","1ng2u86yfrv":"30","1nsyy87mfjm":"30","1xyr3a1mnfp":"30","1wlkbkj3nbs":"30","y2oa87xw44":"30","2fsgvo22rii":"30","1j41l4no6f0":"30","cha2acxj5s":"30","1qqdnlpoglo":"30","fj3pv47j92":"30","19hkjsiulvp":"30","e0ua98rzjp":"30","1yrh2waifl6":"30","cc7t8eu246":"30","27sn4hn00v2":"30","12lrbzobamh":"30","1rnslam0cin":"30","13rynw2vdi5":"30","187mw70w242":"30","28y26eo5z6h":"30","1z3acs0vcaq":"30","10myu5glm5h":"30","25lh7yp3b5n":"30","6j2g76uyel":"30","wib3e8veod":"30","1sqis4c741b":"30","lyvb1t2iao":"30","1myc616jbmf":"30","10fm90r7bn6":"30","wr3hltl52s":"30","1mhornb8v17":"30","2ejyngpso5x":"30","6hs6gr50c5":"30","1w82y0mds7p":"30","15u3zo2m1fq":"30","24ybomk7k53":"30","1m31ekjsatp":"30","lpq7a97sfm":"30","29d9wt40ig8":"30","1q8np21howw":"30","t979vydpfa":"30","2fnx7b0gbi":"30","2cl9tmoc3m3":"30","2d8f1r8evqz":"30","3rgt7p6a4i":"30","wl1jktt8zm":"30","1b8p6h5dtvi":"30","20zloazs22z":"30","ywebs37sl5":"30","1e17jbrp11h":"30","1qwkz3laz2i":"30","18vfop10oii":"30","1qiosu6ksq0":"30","2s920kmzhh":"30","x2d70azf4f":"30","1rr8gbqo6iu":"30","11rk367vzpk":"30","154vtcyhiol":"30","268r8nbpqgq":"30","6xm5l0h917":"30","s3com0h4cs":"30","bs3xv3mnuv":"30","v4xxvism7g":"30","cdgozpme78":"30","575mjfmng6":"30","2c483qeespr":"30","1dh5q1p74yh":"30","1u43uyo84xj":"30","15e83ad7rbd":"30","1s1dqdy89lg":"30","leq57w6tqq":"30","1izkqtb75eq":"30","hioh4gexr1":"30","5lsz76417":"30","t7a9ztcq67":"30","glb2btrrd4":"30","3ckuiz8usn":"30","1aub1cvwdcj":"30","23n8wv2ks9d":"30","tbymf2bgif":"30","woyaw6943o":"30","2az95krbc7v":"30","hvyqyc0y60":"30","13d7gracyit":"30","sgnaieyvxy":"30","pswumvcxt0":"30","1d2tgn907g7":"30","wr6yr14m6x":"30","1a6tsbk5vlb":"30","14zpnthbuhr":"30","1iln5iaujqj":"30","12cajawf4yv":"30","26qxm6n5zfl":"30","26sqfcoyify":"30","1f17ljyio5y":"30","3grtw1hh8z":"30","1l0mq404gu8":"30","15gm9flqjhh":"30","d6nqep2s2m":"30","1egomfyi1ti":"30","27b180jrkvk":"30","14nxpaxznzq":"30","2cmmlwkn6bd":"30","1kjuoj2k193":"30","f8kul6yd9z":"30","1w3xz5dq7l0":"30","15glfbwpxb5":"30","1vffs55vctq":"30","xbvg12gapj":"30","1axs37r61s3":"30","286w0bxc1w3":"30","zjia7bei2o":"30","25yyq43dax9":"30","dt11ghwddt":"30","29crl5easmy":"90","s5ofamqk6b":"90","nfxmc3oiau":"90","1l2frx3e758":"90","251mp04bim6":"90","pzv32czpqp":"90","1ghwton3gvi":"90","29ro99ihh5s":"90","1jup9r6hgzr":"90","1srle4ioxvu":"90","1raxdt6iv6r":"90","28f1c09mzdp":"90","uio6xwbcye":"90","1oohp02ek8n":"90","1luv1c3ise8":"90","2d1rxq8bfhg":"90","8sje26uoym":"90","fb1ulkpvvi":"90","dng5ljcolg":"90","w0q190fiql":"90","1syvaw4c59v":"90","17gqlystmyb":"90","2ehmass03sw":"90","1sgfyvwxgoa":"90","1f11j0xgqvm":"90","nqjgn2wkfg":"90","19798friw6w":"90","14fon1vnrur":"90","13wbs9kjcgi":"90","25kfx6igooc":"90","2afj38ea4l6":"90","jm5gojjar2":"90","1arbowc6mec":"90","1p5y6ryjb20":"90","16f3bxqfjsc":"90","12c2ssb8x49":"90","25pmwe94wpu":"90","29hxsax01hr":"90","28l8b5ih435":"90","1kgk6ct6roo":"90","1d45r6l76cy":"90","197pw2w0lxb":"90","mpurm5vqwo":"90","b3vde4wphm":"90","12iay2mi31f":"90","1mt3wkwr864":"90","1imaf95dxlk":"90","lwnb62ns2u":"90","h3m9o55tln":"90","13zjhtwk1i3":"90"};
+const PROMOS=["kijju","seoga","exlaf","F74","w1ksovskyyy"];
+const PLANS=[{id:"30",n:"30 дней",p:39,d:"Для знакомства с клиентом"},{id:"90",n:"90 дней",p:79,d:"Выгоднее на 32%",hot:1},{id:"f",n:"Навсегда",p:179,d:"Разовая оплата, без продлений"}];
+const DAYS={"30":30,"90":90};
+// URL лаунчера: замени на свою прямую ссылку
+const LAUNCHER_URL="";
+let mode="login",promo=null;
+const $=id=>document.getElementById(id);
+const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function h(s){let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909);b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);return(4294967296*(2097151&b)+(a>>>0)).toString(36)}
+async function sha(s){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode("sirias:"+s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+const users=()=>ls.get("sd_users")||{};
+const cur=()=>{const s=ls.get("sd_session");return s&&users()[s.u]?s.u:null};
+function openAuth(m){mode=m;$("modal").classList.add("on");$("tl").classList.toggle("on",m==="login");$("tr").classList.toggle("on",m==="reg");$("go").textContent=m==="reg"?"Создать аккаунт":"Войти";$("amsg").textContent="";$("regx").classList.toggle("hide",m!=="reg");$("ul").textContent=m==="reg"?"Логин":"Логин или почта";$("p").autocomplete=m==="reg"?"new-password":"current-password"}
+function closeAuth(){$("modal").classList.remove("on")}
+async function submitAuth(){
+ let u=$("u").value.trim().toLowerCase();const p=$("p").value,m=$("amsg");m.className="msg";
+ if(mode==="reg"&&!/^[a-z0-9_]{3,20}$/.test(u))return m.textContent="Логин: 3–20 символов, латиница, цифры или _";
+ if(p.length<6)return m.textContent="Пароль должен быть не короче 6 символов";
+ const all=users(),hp=await sha(p);
+ if(mode==="reg"){const em=$("em").value.trim().toLowerCase(),pr=$("pr").value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em))return m.textContent="Введи корректную почту";if(all[u])return m.textContent="Такой логин уже занят";if(Object.values(all).some(x=>x.email===em))return m.textContent="Эта почта уже зарегистрирована";let pc=null;if(pr){pc=PROMOS.find(c=>c.toLowerCase()===pr.toLowerCase());if(!pc)return m.textContent="Такого промокода нет"}all[u]={pw:hp,email:em,promo:pc,sub:null,created:Date.now()};ls.set("sd_users",all)}
+ else{const k=all[u]?u:Object.keys(all).find(x=>all[x].email===u);if(!k||all[k].pw!==hp)return m.textContent="Неверный логин или пароль";u=k}
+ ls.set("sd_session",{u,t:Date.now()});$("p").value="";closeAuth();render();
+}
+function logout(){try{localStorage.removeItem("sd_session")}catch(e){}render()}
+function subText(s){if(!s)return"нет";if(s.t==="f")return"Навсегда";const left=Math.ceil((s.exp-Date.now())/864e5);return left>0?"Осталось "+left+" дн.":"Истекла"}
+function redeem(){
+ const u=cur(),m=$("kmsg");m.className="msg";
+ const k=$("key").value.trim().toUpperCase(),t=KEYS[h(k)];
+ if(!t)return m.textContent="Ключ не найден. Проверь, что ввёл его без ошибок";
+ const all=users(),used=ls.get("sd_used")||[];
+ if(used.includes(h(k)))return m.textContent="Этот ключ уже активирован";
+ const s=all[u].sub;let exp=null;
+ if(t!=="f"){const base=s&&s.t!=="f"&&s.exp>Date.now()?s.exp:Date.now();exp=base+DAYS[t]*864e5}
+ if(s&&s.t==="f"&&t!=="f")return m.textContent="У тебя уже есть подписка навсегда";
+ all[u].sub={t,exp};ls.set("sd_users",all);used.push(h(k));ls.set("sd_used",used);
+ m.className="msg ok";m.textContent="Ключ активирован: "+(t==="f"?"навсегда":DAYS[t]+" дней");$("key").value="";render();
+}
+function copyPromo(c){promo=c;try{navigator.clipboard.writeText(c)}catch(e){}$("pmsg").textContent="Код "+c+" скопирован и применён: скидка 15%";renderPlans()}
+function renderPlans(){
+ $("plansGrid").innerHTML=PLANS.map(p=>{const np=promo?Math.round(p.p*.85):p.p;
+ return `<div class="card${p.hot?" hot":""}"><h3>${p.n}</h3><div class="price">${promo?"<s>"+p.p+" ₽</s>":""}${np} ₽</div><p>${p.d}</p><br><button class="btn ${p.hot?"":"g"}" onclick="buy()">Купить</button></div>`}).join("")}
+function buy(){if(!cur())return openAuth("reg");alert("Оплата пока не подключена. Подключи платёжную систему и ссылку на покупку.")}
+function render(){
+ const u=cur();
+ $("nav").innerHTML=u?`<button class="btn g" onclick="show('home')">Главная</button><button class="btn g" onclick="show('profile')">Профиль</button><button class="btn g" onclick="logout()">Выйти</button>`:`<button class="btn g" onclick="openAuth('login')">Вход</button><button class="btn" onclick="openAuth('reg')">Регистрация</button>`;
+ promo=u?(users()[u].promo||null):null;renderPlans();
+ if(!u){show('home');return}
+ const a=users()[u];$("pname").textContent=u;$("pinfo").textContent=(a.email?a.email+". ":"")+"Аккаунт создан "+new Date(a.created).toLocaleDateString("ru-RU");
+ $("psub").textContent=subText(a.sub);
+ $("promos").innerHTML=a.promo?`<span class="chip" style="cursor:default">${a.promo}</span><span class="pill">закреплён, изменить нельзя</span>`:PROMOS.map(c=>`<button class="chip" onclick="copyPromo('${c}')">${c}</button>`).join("");
+ $("dl").href=LAUNCHER_URL||"#";$("dlmsg").textContent=LAUNCHER_URL?"":"Ссылка на файл ещё не задана";
+}
+function show(w){const u=cur();$("home").classList.toggle("hide",w==="profile"&&!!u);$("profile").classList.toggle("hide",!(w==="profile"&&u))}
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAuth();if(e.key==="Enter"&&$("modal").classList.contains("on"))submitAuth()});
+renderPlans();render();if(cur())show('profile');
+</script></body></html>
